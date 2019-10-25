@@ -1,4 +1,4 @@
-# Tutorial walk-through
+# Tutorial walkthrough
 
 This is a tutorial on how to build a simple Web app using the LDflex as a query language to extract data from distributed RDF Knowledge Graphs.
 
